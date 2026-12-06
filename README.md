@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-mcp.png" alt="Nodal MCP as a glowing hub with its numbers: 108 projects, 910 tools, 59 trading venues, 7 lending markets, 20 vault and reward protocols. Status: built, not released." width="100%"></p>
+<p align="center"><img src="media/mcp.webp" alt="Screenshot of the Nodal MCP section on nodaltrace.si: "Nodal MCP connects your agent to DeFi", the glowing hub with clusters, and the numbers 108 projects, 910 tools, 59 trading venues, 7 lending markets, 20 vault and reward protocols. Built, not yet released." width="100%"></p>
 
 # Nodal MCP
 
