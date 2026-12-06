@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-mcp.png" alt="Nodal MCP as a glowing hub with its numbers: 108 projects, 910 tools, 59 trading venues, 7 lending markets, 20 vault and reward protocols. Status: built, not released." width="100%"></p>
+
 # Nodal MCP
 
 *Built, not released*
