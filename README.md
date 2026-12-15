@@ -1,6 +1,6 @@
 # Nodal MCP
 
-*Launching soon*
+*Coming soon* &nbsp;·&nbsp; locked
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
@@ -8,7 +8,7 @@ The connection Nodal's agents build on. One connection to 102 projects and 888 t
 
 Every action returns a preview and a signing link. Nodal never signs, and never asks for a key or recovery phrase. Guard checks every step.
 
-Nodal MCP is not open yet. Setup steps are announced at launch. No contracts are deployed. Nothing is audited.
+Nodal MCP is not open yet. Setup steps are announced when it opens. No contracts are deployed. Nothing is audited.
 
 ---
 
