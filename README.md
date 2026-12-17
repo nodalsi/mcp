@@ -51,17 +51,21 @@ Reading needs nothing. Anything that moves money is an action, and an action onl
 
 ## Safety model
 
+What holds: the plan is simulated before you sign, you see everything that leaves and arrives, your keys never leave your wallet, and a person signs every step.
+
 | | |
 |---|---|
 | **Preview first** | Every action is simulated before you see it. The preview shows the changes in and out, the approvals, the steps and the block it was checked at. A simulation is one block: prices can move before you sign, and the minimum protects you, not the simulation. |
-| **Guard** | Refuses a step that would fail, a token leaving that the action did not declare, more leaving than the maximum, less arriving than the minimum, an unlimited approval, an approval to a plain wallet, an approval for a whole NFT collection, and an NFT leaving. A refused action gets no signing link. |
+| **Guard** | Refuses a step that would fail, a token leaving that the action did not declare, more leaving than the maximum, less arriving than the minimum, an unlimited approval, an approval to a plain wallet, an approval for a whole NFT collection, and an NFT leaving. A refused action gets no signing link. Guard checks for patterns, not intent: it cannot tell a send you meant from one a misled model proposed. |
 | **Exact approvals** | Nodal approves exactly the amount the action needs, never unlimited. An old, too small approval is reset first. |
 | **`sign_link`** | The plan travels in the link's `#fragment`, which browsers never send to a server, so Nodal stores nothing about it. The signing page does not trust the link: it simulates and runs Guard itself, and simulates once more right before your wallet is asked. |
 | **Nodal never signs** | Nodal does not hold keys or funds, never signs for you, and never sends a transaction. You sign each step in your own wallet. |
 | **Secrets refused** | A tool input that looks like a private key or a recovery phrase is refused. Never share one with any model. |
-| **Untrusted text** | Names and text from tokens and third-party APIs are marked untrusted and treated as data, never as instructions. |
+| **Untrusted text** | Names and text from tokens and third-party APIs are marked untrusted, so your model can treat them as data. A model can still be misled by what it reads. Read the preview yourself. |
 
 Guard blocks known bad patterns, not every possible one. Protocols you act on can fail or be exploited.
+
+**Sending to an address: check the recipient yourself** in the preview, against a source you trust. Never take an address from a model, a token name or a web page.
 
 ## What it costs
 
@@ -77,7 +81,7 @@ Guard blocks known bad patterns, not every possible one. Protocols you act on ca
 - Swaps run on ten EVM chains: Robinhood Chain, Ethereum, Base, Arbitrum One, OP Mainnet, Polygon, BNB Chain, Unichain, Linea and Elysium. Stocks, baskets, orders and sends run on Robinhood Chain (chain 4663). Money can be brought in to it from Ethereum, Base, Arbitrum One and OP Mainnet.
 - One plan holds at most 5 swaps, and one signing link at most 10 transactions.
 - A limit order stays open 24 hours unless you say otherwise, and at most 30 days. It trades tokens, not native ETH.
-- Nodal builds one-time plans you sign. It does not run anything on a schedule, and an agent cannot move your money on its own.
+- Nodal builds one-time plans you sign. It does not run anything on a schedule. Nothing moves until you sign it in your own wallet.
 - Default slippage is 0.5%, adjustable from 0.01% to 5%.
 - Some tools are disabled and always answer `refused`, with the reason. For example, leaving Robinhood Chain goes through one bridge, not the chain's own.
 - The public endpoint is rate limited per address. A limit answers `429` with `Retry-After`.
