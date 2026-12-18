@@ -4,7 +4,7 @@
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [Docs](https://nodaltrace.si/docs#mcp) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
-The connection Nodal's agents build on, now open to the model you already use. One connection to 102 projects and 888 tools: 59 trading venues, 7 lending markets and 19 vault and reward protocols.
+The connection Nodal's agents build on, now open to the model you already use. One connection to 102 projects and 898 tools: 59 trading venues, 7 lending markets and 19 vault and reward protocols.
 
 Nodal builds custom financial systems that move, deploy and manage your capital from one sentence. Nodal MCP is the layer underneath. Your model reads the chain, builds a plan, and hands you a signing link. You sign in your own wallet. Nodal never signs.
 
