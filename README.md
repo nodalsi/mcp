@@ -4,9 +4,11 @@
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [Docs](https://nodaltrace.si/docs#mcp) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
-The connection Nodal's agents build on, now open to the model you already use. One connection to 102 projects and 898 tools: 59 trading venues, 7 lending markets and 19 vault and reward protocols.
+The connection Nodal's agents build on, now open to the model you already use. One connection to 102 projects and 901 tools: 59 trading venues, 7 lending markets and 19 vault and reward protocols.
 
 Nodal builds custom financial systems that move, deploy and manage your capital from one sentence. Nodal MCP is the layer underneath. Your model reads the chain, builds a plan, and hands you a signing link. You sign in your own wallet. Nodal never signs.
+
+Nodal Vault adds three tools that only read and prepare: `vault_status`, `vault_deposit_for_credits` and `vault_topup`. Top up needs a wallet sign-in in Trace, so outside clients are refused.
 
 ## Connect in one minute
 
@@ -89,7 +91,7 @@ Guard blocks known bad patterns, not every possible one. Protocols you act on ca
 
 ## Status
 
-Live. Nodal MCP is built and tested against mainnet with reads and simulations. No contracts are deployed and nothing is audited. Trace Agent and Nodal Guard are live; the other Nodal agents and the Open Agent Network are coming.
+Live. Nodal MCP is built and tested against mainnet with reads and simulations. No contracts are deployed and nothing is audited. Trace Agent, Nodal Guard and Nodal Vault are live; the other Nodal agents and the Open Agent Network are coming.
 
 ## Report a problem
 
